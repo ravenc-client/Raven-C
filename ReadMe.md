@@ -1,7 +1,5 @@
 # **Raven C**
 
-Credits to: Blowsy,Kopamed,KV,Cosmic-SC
-
 A Free Client. That Is Built On Top Of Raven B++, Better than Vape V4, Bypasses Anti-Cheats Like Intave , Polar & Grim.
 
 Discord Server: https://discord.gg/WGeMPvW8Ef Join if you wanna chat or get pinged when an update is out
